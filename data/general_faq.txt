@@ -1,0 +1,25 @@
+# General FAQ: Browser Troubleshooting and Performance
+
+If our web interface is loading slowly or refusing to render dashboard components, it is usually caused by outdated cache files or stale cookies stored in your browser.
+
+## Browser Cache and Cookies Troubleshooting Guide
+
+Follow these steps to clear cookies and cache in your web browser:
+
+1.  **Google Chrome / Microsoft Edge**:
+    *   Press `Ctrl + Shift + Delete` (Windows) or `Cmd + Shift + Delete` (Mac) to open the "Clear browsing data" settings panel.
+    *   Set the Time range to "All time".
+    *   Check the checkboxes next to "Cookies and other site data" and "Cached images and files".
+    *   Click the "Clear data" / "Clear now" button.
+    *   Restart your browser and refresh the page.
+
+2.  **Mozilla Firefox**:
+    *   Click the menu button (three horizontal lines) and select "Settings".
+    *   Select "Privacy & Security" on the left menu.
+    *   Scroll down to the "Cookies and Site Data" section and click "Clear Data...".
+    *   Select "Cookies and Site Data" and "Cached Web Content", then click "Clear".
+
+3.  **Safari (macOS)**:
+    *   Click "Safari" in the top menu and select "Settings" (or "Preferences").
+    *   Navigate to the "Privacy" tab and click "Manage Website Data...".
+    *   Click "Remove All" to clear stored cookies and files.

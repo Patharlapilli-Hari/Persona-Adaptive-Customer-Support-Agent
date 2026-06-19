@@ -1,0 +1,22 @@
+# Webhook Setup and Signature Verification
+
+Webhooks allow you to receive real-time HTTP POST notifications when events occur in your account (e.g., successful payment, subscription cancelled, user created).
+
+## Setting Up Webhooks
+
+1.  Log in to your developer dashboard and navigate to **Webhooks**.
+2.  Click **Add Endpoint**.
+3.  Enter your server endpoint URL (e.g., `https://api.yourdomain.com/webhooks`).
+4.  Select the event types you want to subscribe to (e.g., `payment.succeeded`, `invoice.disputed`).
+5.  Click **Save**. You will be presented with a Webhook Signing Secret (`whsec_...`).
+
+## Security Verification (Signature Verification)
+
+To verify that the webhook event was sent by us and not a third party:
+
+1.  Retrieve the `X-Adsparkx-Signature` header from the incoming request.
+2.  The header contains a timestamp and a signature: `t=1672531199,v1=sha256_hash_value`.
+3.  Calculate the HMAC signature locally using the HMAC SHA-256 algorithm:
+    *   **Payload to sign**: Concatenate the timestamp, a dot `.`, and the raw JSON request body: `timestamp.raw_json_body`.
+    *   **Key**: Use your Webhook Signing Secret (`whsec_...`).
+4.  Compare your generated hash with the `v1` signature. If they match, the request is authentic.

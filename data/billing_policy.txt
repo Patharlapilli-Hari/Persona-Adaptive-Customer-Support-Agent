@@ -1,0 +1,18 @@
+# Adsparkx Customer Billing Policy and Disputes
+
+Welcome to the Adsparkx Customer Support Billing Policy. This document defines our standard procedures for payments, duplicate charges, refund requests, and billing disputes.
+
+## Billing Disputes & Resolution Timelines
+
+If you suspect an error on your invoice or have a dispute regarding your account charges:
+1.  **Resolution Timeline**: All formal billing disputes are investigated by our accounts audit division. The standard timeline for resolution is between 3 to 5 business days from the initial filing.
+2.  **SLA Credits**: If the dispute is related to operational downtime (decreased uptime below our SLA of 99.9%), we will calculate and apply service credits directly to your subsequent monthly statement.
+
+## Refund Requests and Duplicate Charges
+
+*   **Refund Policy**: We offer a standard 14-day refund window for initial service subscriptions. Refund demands submitted after this window are reviewed on a case-by-case basis.
+*   **Duplicate Charges**: If you notice multiple duplicate transactions on your credit card or bank statement:
+    1.  File an immediate billing report.
+    2.  Provide the transaction IDs and payment dates.
+    3.  Once verified, duplicate transactions will be voided or refunded immediately (taking 2-5 banking days to reflect).
+*   **Sensitive Operations**: Account modifications, billing cancellations, and refund processing are classified as high-security operations. Support agents cannot perform these operations directly and must escalate these requests to a senior billing manager or live human administrator.
